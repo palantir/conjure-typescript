@@ -15,8 +15,8 @@ function isBar(obj: IUnionWithDocs): obj is IUnionWithDocs_Bar {
 
 function bar(obj: number): IUnionWithDocs_Bar {
     return {
-        bar: obj,
         type: "bar",
+        bar: obj,
     };
 }
 
@@ -26,8 +26,8 @@ function isFoo(obj: IUnionWithDocs): obj is IUnionWithDocs_Foo {
 
 function foo(obj: string): IUnionWithDocs_Foo {
     return {
-        foo: obj,
         type: "foo",
+        foo: obj,
     };
 }
 

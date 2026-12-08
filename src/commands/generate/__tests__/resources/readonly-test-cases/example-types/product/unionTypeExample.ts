@@ -42,8 +42,8 @@ function isStringExample(obj: IUnionTypeExample): obj is IUnionTypeExample_Strin
 
 function stringExample(obj: IStringExample): IUnionTypeExample_StringExample {
     return {
-        stringExample: obj,
         type: "stringExample",
+        stringExample: obj,
     };
 }
 
@@ -53,8 +53,8 @@ function isSet(obj: IUnionTypeExample): obj is IUnionTypeExample_Set {
 
 function set(obj: ReadonlyArray<string>): IUnionTypeExample_Set {
     return {
-        set: obj,
         type: "set",
+        set: obj,
     };
 }
 
@@ -64,8 +64,8 @@ function isThisFieldIsAnInteger(obj: IUnionTypeExample): obj is IUnionTypeExampl
 
 function thisFieldIsAnInteger(obj: number): IUnionTypeExample_ThisFieldIsAnInteger {
     return {
-        thisFieldIsAnInteger: obj,
         type: "thisFieldIsAnInteger",
+        thisFieldIsAnInteger: obj,
     };
 }
 
@@ -75,8 +75,8 @@ function isAlsoAnInteger(obj: IUnionTypeExample): obj is IUnionTypeExample_AlsoA
 
 function alsoAnInteger(obj: number): IUnionTypeExample_AlsoAnInteger {
     return {
-        alsoAnInteger: obj,
         type: "alsoAnInteger",
+        alsoAnInteger: obj,
     };
 }
 
@@ -86,8 +86,8 @@ function isIf(obj: IUnionTypeExample): obj is IUnionTypeExample_If {
 
 function if_(obj: number): IUnionTypeExample_If {
     return {
-        if: obj,
         type: "if",
+        if: obj,
     };
 }
 
@@ -97,8 +97,8 @@ function isNew(obj: IUnionTypeExample): obj is IUnionTypeExample_New {
 
 function new_(obj: number): IUnionTypeExample_New {
     return {
-        new: obj,
         type: "new",
+        new: obj,
     };
 }
 
@@ -108,8 +108,8 @@ function isInterface(obj: IUnionTypeExample): obj is IUnionTypeExample_Interface
 
 function interface_(obj: number): IUnionTypeExample_Interface {
     return {
-        interface: obj,
         type: "interface",
+        interface: obj,
     };
 }
 

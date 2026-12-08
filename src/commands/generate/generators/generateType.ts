@@ -398,9 +398,11 @@ function processUnionMembers(
         const factoryName = isValidFunctionName(memberName) ? memberName : `${memberName}_`;
         functions.push({
             kind: StructureKind.Function,
+            // Placing `type` before the payload improves deserialization performance because the
+            // target union variant is known immediately.
             statements: `return {
-                ${memberName}: obj,
                 type: ${doubleQuote(memberName)},
+                ${memberName}: obj,
             };`,
             name: factoryName,
             parameters: [

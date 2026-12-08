@@ -16,8 +16,8 @@ function isRecursiveField(obj: IRecursiveUnion): obj is IRecursiveUnion_Recursiv
 
 function recursiveField(obj: IRecursiveUnion): IRecursiveUnion_RecursiveField {
     return {
-        recursiveField: obj,
         type: "recursiveField",
+        recursiveField: obj,
     };
 }
 
@@ -27,8 +27,8 @@ function isStringAlias(obj: IRecursiveUnion): obj is IRecursiveUnion_StringAlias
 
 function stringAlias(obj: IStringAlias): IRecursiveUnion_StringAlias {
     return {
-        stringAlias: obj,
         type: "stringAlias",
+        stringAlias: obj,
     };
 }
 

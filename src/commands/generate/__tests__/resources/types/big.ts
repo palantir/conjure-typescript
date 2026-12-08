@@ -11,8 +11,8 @@ function isLittle(obj: IBig): obj is IBig_Little {
 
 function little(obj: ILittle.ILittle): IBig_Little {
     return {
-        little: obj,
         type: "little",
+        little: obj,
     };
 }
 

@@ -14,8 +14,8 @@ function isString(obj: IUnionTypeExample): obj is IUnionTypeExample_String {
 
 function string(obj: string): IUnionTypeExample_String {
     return {
-        string: obj,
         type: "string",
+        string: obj,
     };
 }
 
@@ -25,8 +25,8 @@ function isSet(obj: IUnionTypeExample): obj is IUnionTypeExample_Set {
 
 function set(obj: Array<string>): IUnionTypeExample_Set {
     return {
-        set: obj,
         type: "set",
+        set: obj,
     };
 }
 

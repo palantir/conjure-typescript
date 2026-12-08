@@ -9,8 +9,8 @@ function isDouble(obj: ILittle): obj is ILittle_Double {
 
 function double(obj: number | "NaN"): ILittle_Double {
     return {
-        double: obj,
         type: "double",
+        double: obj,
     };
 }
 
