@@ -19,8 +19,8 @@ function isBar(obj: IPrimitiveUnion): obj is IPrimitiveUnion_Bar {
 
 function bar(obj: number): IPrimitiveUnion_Bar {
     return {
-        bar: obj,
         type: "bar",
+        bar: obj,
     };
 }
 
@@ -30,8 +30,8 @@ function isFoo(obj: IPrimitiveUnion): obj is IPrimitiveUnion_Foo {
 
 function foo(obj: string): IPrimitiveUnion_Foo {
     return {
-        foo: obj,
         type: "foo",
+        foo: obj,
     };
 }
 
@@ -41,8 +41,8 @@ function isUuid(obj: IPrimitiveUnion): obj is IPrimitiveUnion_Uuid {
 
 function uuid(obj: string): IPrimitiveUnion_Uuid {
     return {
-        uuid: obj,
         type: "uuid",
+        uuid: obj,
     };
 }
 

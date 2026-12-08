@@ -19,8 +19,8 @@ function isFoo(obj: IUnion): obj is IUnion_Foo {
 
 function foo(obj: string): IUnion_Foo {
     return {
-        foo: obj,
         type: "foo",
+        foo: obj,
     };
 }
 
@@ -30,8 +30,8 @@ function isBar(obj: IUnion): obj is IUnion_Bar {
 
 function bar(obj: number): IUnion_Bar {
     return {
-        bar: obj,
         type: "bar",
+        bar: obj,
     };
 }
 
@@ -41,8 +41,8 @@ function isBaz(obj: IUnion): obj is IUnion_Baz {
 
 function baz(obj: number): IUnion_Baz {
     return {
-        baz: obj,
         type: "baz",
+        baz: obj,
     };
 }
 

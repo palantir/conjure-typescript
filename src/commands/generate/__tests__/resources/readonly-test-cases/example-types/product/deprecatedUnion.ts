@@ -24,8 +24,8 @@ function isGood(obj: IDeprecatedUnion): obj is IDeprecatedUnion_Good {
 
 function good(obj: string): IDeprecatedUnion_Good {
     return {
-        good: obj,
         type: "good",
+        good: obj,
     };
 }
 
@@ -36,8 +36,8 @@ function isNoGood(obj: IDeprecatedUnion): obj is IDeprecatedUnion_NoGood {
 /** @deprecated use good */
 function noGood(obj: string): IDeprecatedUnion_NoGood {
     return {
-        noGood: obj,
         type: "noGood",
+        noGood: obj,
     };
 }
 
@@ -48,8 +48,8 @@ function isNoGoodDoc(obj: IDeprecatedUnion): obj is IDeprecatedUnion_NoGoodDoc {
 /** @deprecated use good */
 function noGoodDoc(obj: string): IDeprecatedUnion_NoGoodDoc {
     return {
-        noGoodDoc: obj,
         type: "noGoodDoc",
+        noGoodDoc: obj,
     };
 }
 

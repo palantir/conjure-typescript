@@ -552,14 +552,14 @@ describe("generateType", () => {
 
         expect(contents).toContain(`function enum_(obj: string): IMyUnion_Enum {
     return {
-        enum: obj,
         type: "enum",
+        enum: obj,
     };
 }`);
         expect(contents).toContain(`function function_(obj: number): IMyUnion_Function {
     return {
-        function: obj,
         type: "function",
+        function: obj,
     };
 }`);
     });

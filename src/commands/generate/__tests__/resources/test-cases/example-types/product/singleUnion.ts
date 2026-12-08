@@ -9,8 +9,8 @@ function isFoo(obj: ISingleUnion): obj is ISingleUnion_Foo {
 
 function foo(obj: string): ISingleUnion_Foo {
     return {
-        foo: obj,
         type: "foo",
+        foo: obj,
     };
 }
 

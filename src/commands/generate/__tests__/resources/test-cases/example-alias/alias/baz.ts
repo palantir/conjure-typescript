@@ -14,8 +14,8 @@ function isStr(obj: IBaz): obj is IBaz_Str {
 
 function str(obj: string): IBaz_Str {
     return {
-        str: obj,
         type: "str",
+        str: obj,
     };
 }
 
@@ -25,8 +25,8 @@ function isDate(obj: IBaz): obj is IBaz_Date {
 
 function date(obj: string): IBaz_Date {
     return {
-        date: obj,
         type: "date",
+        date: obj,
     };
 }
 
