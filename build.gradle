@@ -59,7 +59,7 @@ task distTar(type: Tar) {
 
     eachFile { file ->
         if (!file.getName().endsWith(".bat")) {
-            file.setMode(0755)
+            file.permissions { unix(0755) }
         }
     }
 }
