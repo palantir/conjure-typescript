@@ -16,9 +16,9 @@
  */
 
 export function doubleQuote(value: string): string {
-    return `"${value}"`;
+    return `"${value.replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"`;
 }
 
 export function singleQuote(value: string): string {
-    return `'${value}'`;
+    return `'${value.replace(/\\/g, "\\\\").replace(/'/g, "\\'")}'`;
 }
