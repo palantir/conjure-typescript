@@ -321,14 +321,13 @@ export async function generateUnion(
         isExported: true,
     });
     const objectLiteralExpr = variableStatement.getDeclarations()[0].getInitializer() as ObjectLiteralExpression;
-    sourceFile.getFunctions().forEach(f => {
-        const name = f.getName();
-        if (name == null) throw new Error("Name == null! We assign the name above. This should never happen.");
-        objectLiteralExpr.addPropertyAssignment({
-            initializer: name,
-            name,
-        });
-    });
+    // Each ts-morph edit reparses the file, so add all union factories and guards at once.
+    objectLiteralExpr.addPropertyAssignments(
+        sourceFile.getFunctions().map(f => {
+            const name = f.getNameOrThrow();
+            return { name, initializer: name };
+        }),
+    );
 
     sourceFile.formatText();
     return sourceFile.save();
